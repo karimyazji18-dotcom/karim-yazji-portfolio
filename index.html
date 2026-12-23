@@ -1,0 +1,893 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="description" content="Abedalkareem Alyazji - Personal Portfolio">
+<meta name="author" content="Abedalkareem Alyazji">
+
+<title>Abedalkareem Alyazji | Portfolio</title>
+
+<style>
+:root {
+    --bg: #080f1e;
+    --card: #111c30;
+    --accent: #38bdf8;
+    --text: #e2e8f0;
+    --muted: #94a3b8;
+    --gold: #facc15;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.8;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* NAVIGATION */
+
+nav {
+    padding: 20px 0;
+    border-bottom: 1px solid #263449;
+    background: #0b1528;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.nav-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo {
+    color: var(--accent);
+    font-weight: bold;
+    font-size: 23px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: var(--text);
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: var(--accent);
+}
+
+/* HERO */
+
+.hero {
+    min-height: 480px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    padding: 100px 0;
+    background:
+    radial-gradient(circle at top right, #153451, transparent 45%),
+    linear-gradient(135deg, #080f1e, #101c34);
+}
+
+.hero h1 {
+    font-size: clamp(32px, 6vw, 55px);
+    margin: 15px 0;
+}
+
+.hero h1 span {
+    color: var(--accent);
+}
+
+.hero p {
+    max-width: 700px;
+    margin: 15px auto;
+    color: var(--muted);
+}
+
+.subtitle {
+    color: var(--accent);
+    letter-spacing: 3px;
+    font-size: 13px;
+    text-transform: uppercase;
+}
+
+.buttons {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.primary {
+    background: var(--accent);
+    color: #07111f;
+}
+
+.secondary {
+    border: 1px solid var(--accent);
+    color: var(--accent);
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+    opacity: 0.85;
+}
+
+/* GENERAL SECTIONS */
+
+section {
+    padding: 70px 0;
+}
+
+.section-title {
+    font-size: 30px;
+    color: var(--accent);
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.section-description {
+    text-align: center;
+    color: var(--muted);
+    max-width: 700px;
+    margin: -15px auto 35px;
+}
+
+.about-box,
+.project,
+.certificate {
+    background: var(--card);
+    padding: 28px;
+    border: 1px solid #24334a;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.about-box:hover,
+.project:hover,
+.certificate:hover {
+    border-color: var(--accent);
+    transform: translateY(-4px);
+}
+
+.about-box p {
+    color: var(--muted);
+}
+
+/* SKILLS */
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 14px;
+}
+
+.skill {
+    display: inline-block;
+    background: #1e334c;
+    border: 1px solid #334b68;
+    padding: 10px 18px;
+    border-radius: 25px;
+    color: #bae6fd;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.skill:hover {
+    background: #285276;
+}
+
+/* PROJECTS */
+
+.projects-grid,
+.certificates-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 22px;
+}
+
+.project h3,
+.certificate h3 {
+    color: var(--accent);
+    margin-bottom: 12px;
+}
+
+.project p,
+.certificate p {
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.project a {
+    color: var(--accent);
+    text-decoration: none;
+}
+
+.project a:hover {
+    text-decoration: underline;
+}
+
+/* GOALS */
+
+.goal {
+    border-left: 4px solid var(--accent);
+    background: var(--card);
+    padding: 28px;
+    border-radius: 10px;
+}
+
+.goal p {
+    color: var(--muted);
+}
+
+/* FOOTBALL SECTION */
+
+.football-section {
+    background: linear-gradient(135deg, #101b36, #25152c);
+}
+
+.football-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.football-heading h2 {
+    color: var(--gold);
+    font-size: 35px;
+}
+
+.football-heading p {
+    color: #cbd5e1;
+}
+
+.football-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 22px;
+}
+
+.football-card {
+    background: #17243b;
+    border: 1px solid #39445c;
+    padding: 28px;
+    border-radius: 16px;
+    transition: 0.3s;
+}
+
+.football-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--gold);
+}
+
+.football-card h3 {
+    color: var(--gold);
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.football-card p {
+    color: #cbd5e1;
+    font-size: 14px;
+}
+
+.football-label {
+    display: inline-block;
+    color: var(--gold);
+    background: #263653;
+    padding: 6px 13px;
+    border-radius: 20px;
+    margin-top: 18px;
+    font-size: 12px;
+}
+
+.football-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.stat-box {
+    background: #263653;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.stat-box strong {
+    display: block;
+    font-size: 25px;
+    color: var(--gold);
+}
+
+.stat-box span {
+    color: #cbd5e1;
+    font-size: 13px;
+}
+
+/* FOOTBALL HISTORY */
+
+.history-box {
+    background: #17243b;
+    padding: 28px;
+    border: 1px solid #39445c;
+    border-radius: 15px;
+    margin-top: 35px;
+}
+
+.history-box h3 {
+    color: var(--gold);
+    margin-bottom: 15px;
+}
+
+.history-box p {
+    color: #cbd5e1;
+}
+
+/* FOOTBALL TABLE */
+
+.football-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.football-table th,
+.football-table td {
+    border-bottom: 1px solid #39445c;
+    padding: 14px;
+    text-align: left;
+    color: #e2e8f0;
+}
+
+.football-table th {
+    color: var(--gold);
+}
+
+/* FOOTBALL LINKS */
+
+.football-link {
+    display: inline-block;
+    color: var(--gold);
+    margin-top: 18px;
+    text-decoration: none;
+}
+
+.football-link:hover {
+    text-decoration: underline;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 35px 15px;
+    border-top: 1px solid #263449;
+    background: #080f1e;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media(max-width: 700px) {
+
+    .nav-content {
+        flex-direction: column;
+    }
+
+    nav ul {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .hero {
+        padding: 70px 0;
+    }
+
+    section {
+        padding: 45px 0;
+    }
+
+    .section-title {
+        font-size: 25px;
+    }
+
+    .football-heading h2 {
+        font-size: 28px;
+    }
+
+    .football-table th,
+    .football-table td {
+        padding: 9px;
+        font-size: 12px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<nav>
+<div class="container nav-content">
+
+    <div class="logo">AKY.</div>
+
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certifications">Certificates</a></li>
+        <li><a href="#football">Football</a></li>
+    </ul>
+
+</div>
+</nav>
+
+<!-- HERO -->
+
+<header class="hero" id="home">
+<div class="container">
+
+    <div class="subtitle">Aspiring Computer Scientist</div>
+
+    <h1>
+        My Name Is
+        <span>Abedalkareem Alyazji</span>
+    </h1>
+
+    <p>
+        A passionate technology enthusiast from Gaza, Palestine,
+        interested in Computer Science, Artificial Intelligence,
+        programming and building useful digital solutions.
+    </p>
+
+    <div class="buttons">
+
+        <a href="#projects" class="btn primary">
+            Explore My Projects
+        </a>
+
+        <a href="#football" class="btn secondary">
+            Explore Football
+        </a>
+
+    </div>
+
+</div>
+</header>
+
+<main>
+
+<!-- ABOUT -->
+
+<section id="about">
+<div class="container">
+
+    <h2 class="section-title">About Me</h2>
+
+    <div class="about-box">
+
+        <p>
+            My name is Abedalkareem Alyazji.
+            I am an aspiring Computer Science student
+            from Gaza, Palestine.
+
+            I am passionate about technology,
+            software development, Artificial Intelligence
+            and continuous learning.
+
+            I enjoy exploring new technologies,
+            improving my technical abilities and
+            developing useful digital solutions.
+
+            My ambition is to pursue higher education
+            in Computer Science and contribute to
+            the technology field.
+        </p>
+
+    </div>
+
+</div>
+</section>
+
+<!-- SKILLS -->
+
+<section id="skills">
+<div class="container">
+
+    <h2 class="section-title">Technical Skills</h2>
+
+    <p class="section-description">
+        Technologies and abilities I am learning and developing.
+    </p>
+
+    <div class="skills">
+
+        <span class="skill">HTML5</span>
+        <span class="skill">CSS3</span>
+        <span class="skill">GitHub</span>
+        <span class="skill">Microsoft Copilot Studio</span>
+        <span class="skill">Artificial Intelligence</span>
+        <span class="skill">Problem Solving</span>
+        <span class="skill">Programming Fundamentals</span>
+        <span class="skill">Web Development</span>
+
+    </div>
+
+</div>
+</section>
+
+<!-- PROJECTS -->
+
+<section id="projects">
+<div class="container">
+
+    <h2 class="section-title">My Projects</h2>
+
+    <p class="section-description">
+        Some of my learning activities and development work.
+    </p>
+
+    <div class="projects-grid">
+
+        <article class="project">
+
+            <h3>Personal Portfolio Website</h3>
+
+            <p>
+                A personal website developed using
+                HTML and CSS to present my background,
+                technical skills, projects and interests.
+            </p>
+
+            <span class="skill">HTML</span>
+            <span class="skill">CSS</span>
+
+        </article>
+
+        <article class="project">
+
+            <h3>AI Agent Development</h3>
+
+            <p>
+                A training project focused on building
+                an AI agent using Microsoft Copilot Studio.
+            </p>
+
+            <span class="skill">Microsoft</span>
+            <span class="skill">Artificial Intelligence</span>
+
+        </article>
+
+        <article class="project">
+
+            <h3>Football Information Website</h3>
+
+            <p>
+                An educational web section about football
+                legends, famous players and FC Barcelona.
+            </p>
+
+            <span class="skill">HTML</span>
+            <span class="skill">CSS</span>
+
+        </article>
+
+    </div>
+
+</div>
+</section>
+
+<!-- CERTIFICATIONS -->
+
+<section id="certifications">
+<div class="container">
+
+    <h2 class="section-title">Certifications & Courses</h2>
+
+    <div class="certificates-grid">
+
+        <article class="certificate">
+
+            <h3>Microsoft Applied Skills</h3>
+
+            <p>
+                Build an agent in Microsoft Copilot Studio.
+            </p>
+
+            <span class="skill">Microsoft</span>
+
+        </article>
+
+        <article class="certificate">
+
+            <h3>Harvard CS50</h3>
+
+            <p>
+                Introduction to Computer Science.
+            </p>
+
+            <span class="skill">Computer Science</span>
+
+        </article>
+
+    </div>
+
+</div>
+</section>
+
+<!-- FUTURE GOAL -->
+
+<section id="goal">
+<div class="container">
+
+    <h2 class="section-title">My Future Goal</h2>
+
+    <div class="goal">
+
+        <p>
+            My goal is to study Computer Science at university,
+            strengthen my programming and problem-solving skills,
+            explore Artificial Intelligence and build innovative
+            digital solutions that positively impact my community.
+        </p>
+
+    </div>
+
+</div>
+</section>
+
+<!-- FOOTBALL SECTION -->
+
+<section id="football" class="football-section">
+
+<div class="container">
+
+    <div class="football-heading">
+
+        <h2>Football Legends</h2>
+
+        <p>
+            A small tribute to some of football's
+            most famous names and teams.
+        </p>
+
+    </div>
+
+    <div class="football-grid">
+
+        <!-- MESSI -->
+
+        <article class="football-card">
+
+            <h3>Lionel Messi</h3>
+
+            <p>
+                Lionel Messi is an Argentine football player
+                born in 1987. He is famous for his incredible
+                dribbling, creativity and achievements with
+                FC Barcelona.
+            </p>
+
+            <span class="football-label">
+                Argentine Football Legend
+            </span>
+
+        </article>
+
+        <!-- RONALDO -->
+
+        <article class="football-card">
+
+            <h3>Cristiano Ronaldo</h3>
+
+            <p>
+                Cristiano Ronaldo is a Portuguese football
+                player born in 1985. He is known for his
+                goal-scoring ability, athleticism and
+                remarkable career with several major clubs.
+            </p>
+
+            <span class="football-label">
+                Portuguese Football Legend
+            </span>
+
+        </article>
+
+        <!-- BARCELONA -->
+
+        <article class="football-card">
+
+            <h3>FC Barcelona</h3>
+
+            <p>
+                FC Barcelona is a famous Spanish football
+                club founded in 1899. The club is known
+                for its history, attacking style and
+                youth academy, La Masia.
+            </p>
+
+            <span class="football-label">
+                Founded in 1899
+            </span>
+
+        </article>
+
+    </div>
+
+    <!-- FOOTBALL STATS -->
+
+    <div class="football-stats">
+
+        <div class="stat-box">
+            <strong>1987</strong>
+            <span>Messi's Birth Year</span>
+        </div>
+
+        <div class="stat-box">
+            <strong>1985</strong>
+            <span>Ronaldo's Birth Year</span>
+        </div>
+
+        <div class="stat-box">
+            <strong>1899</strong>
+            <span>Barcelona Founded</span>
+        </div>
+
+        <div class="stat-box">
+            <strong>10</strong>
+            <span>Messi's Barcelona Shirt</span>
+        </div>
+
+    </div>
+
+    <!-- ACHIEVEMENTS TABLE -->
+
+    <div class="history-box">
+
+        <h3>Football Information</h3>
+
+        <p>
+            A quick comparison of football legends
+            and their backgrounds.
+        </p>
+
+        <table class="football-table">
+
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Country</th>
+                    <th>Known For</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+                <tr>
+                    <td>Lionel Messi</td>
+                    <td>Argentina</td>
+                    <td>Dribbling and Creativity</td>
+                </tr>
+
+                <tr>
+                    <td>Cristiano Ronaldo</td>
+                    <td>Portugal</td>
+                    <td>Goals and Athleticism</td>
+                </tr>
+
+                <tr>
+                    <td>FC Barcelona</td>
+                    <td>Spain</td>
+                    <td>Football History</td>
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+    <!-- OFFICIAL LINKS -->
+
+    <div class="history-box">
+
+        <h3>Official Football Websites</h3>
+
+        <p>
+            Visit official websites to discover more
+            about football players and clubs.
+        </p>
+
+        <a class="football-link"
+           href="https://www.fcbarcelona.com/"
+           target="_blank"
+           rel="noopener noreferrer">
+            FC Barcelona Official Website →
+        </a>
+
+        <br>
+
+        <a class="football-link"
+           href="https://www.fifa.com/"
+           target="_blank"
+           rel="noopener noreferrer">
+            FIFA Official Website →
+        </a>
+
+    </div>
+
+</div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer>
+
+    <p>
+        © <span id="year"></span>
+        Abedalkareem Alyazji.
+        All Rights Reserved.
+    </p>
+
+    <p>
+        Built with HTML & CSS | Gaza, Palestine
+    </p>
+
+</footer>
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+document.getElementById("year").textContent =
+    new Date().getFullYear();
+
+</script>
+
+</body>
+</html>
