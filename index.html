@@ -258,143 +258,6 @@ section {
     color: var(--muted);
 }
 
-/* FOOTBALL SECTION */
-
-.football-section {
-    background: linear-gradient(135deg, #101b36, #25152c);
-}
-
-.football-heading {
-    text-align: center;
-    margin-bottom: 45px;
-}
-
-.football-heading h2 {
-    color: var(--gold);
-    font-size: 35px;
-}
-
-.football-heading p {
-    color: #cbd5e1;
-}
-
-.football-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-    gap: 22px;
-}
-
-.football-card {
-    background: #17243b;
-    border: 1px solid #39445c;
-    padding: 28px;
-    border-radius: 16px;
-    transition: 0.3s;
-}
-
-.football-card:hover {
-    transform: translateY(-6px);
-    border-color: var(--gold);
-}
-
-.football-card h3 {
-    color: var(--gold);
-    font-size: 23px;
-    margin-bottom: 15px;
-}
-
-.football-card p {
-    color: #cbd5e1;
-    font-size: 14px;
-}
-
-.football-label {
-    display: inline-block;
-    color: var(--gold);
-    background: #263653;
-    padding: 6px 13px;
-    border-radius: 20px;
-    margin-top: 18px;
-    font-size: 12px;
-}
-
-.football-stats {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
-    gap: 15px;
-    margin-top: 30px;
-}
-
-.stat-box {
-    background: #263653;
-    padding: 20px;
-    border-radius: 12px;
-    text-align: center;
-}
-
-.stat-box strong {
-    display: block;
-    font-size: 25px;
-    color: var(--gold);
-}
-
-.stat-box span {
-    color: #cbd5e1;
-    font-size: 13px;
-}
-
-/* FOOTBALL HISTORY */
-
-.history-box {
-    background: #17243b;
-    padding: 28px;
-    border: 1px solid #39445c;
-    border-radius: 15px;
-    margin-top: 35px;
-}
-
-.history-box h3 {
-    color: var(--gold);
-    margin-bottom: 15px;
-}
-
-.history-box p {
-    color: #cbd5e1;
-}
-
-/* FOOTBALL TABLE */
-
-.football-table {
-    width: 100%;
-    border-collapse: collapse;
-    margin-top: 20px;
-}
-
-.football-table th,
-.football-table td {
-    border-bottom: 1px solid #39445c;
-    padding: 14px;
-    text-align: left;
-    color: #e2e8f0;
-}
-
-.football-table th {
-    color: var(--gold);
-}
-
-/* FOOTBALL LINKS */
-
-.football-link {
-    display: inline-block;
-    color: var(--gold);
-    margin-top: 18px;
-    text-decoration: none;
-}
-
-.football-link:hover {
-    text-decoration: underline;
-}
-
 /* FOOTER */
 
 footer {
@@ -430,16 +293,6 @@ footer {
     .section-title {
         font-size: 25px;
     }
-
-    .football-heading h2 {
-        font-size: 28px;
-    }
-
-    .football-table th,
-    .football-table td {
-        padding: 9px;
-        font-size: 12px;
-    }
 }
 </style>
 </head>
@@ -459,7 +312,6 @@ footer {
         <li><a href="#skills">Skills</a></li>
         <li><a href="#projects">Projects</a></li>
         <li><a href="#certifications">Certificates</a></li>
-        <li><a href="#football">Football</a></li>
     </ul>
 
 </div>
@@ -487,10 +339,6 @@ footer {
 
         <a href="#projects" class="btn primary">
             Explore My Projects
-        </a>
-
-        <a href="#football" class="btn secondary">
-            Explore Football
         </a>
 
     </div>
@@ -601,20 +449,6 @@ footer {
 
         </article>
 
-        <article class="project">
-
-            <h3>Football Information Website</h3>
-
-            <p>
-                An educational web section about football
-                legends, famous players and FC Barcelona.
-            </p>
-
-            <span class="skill">HTML</span>
-            <span class="skill">CSS</span>
-
-        </article>
-
     </div>
 
 </div>
@@ -643,7 +477,31 @@ footer {
 
         <article class="certificate">
 
-            <h3>Harvard CS50</h3>
+            <h3>Python 101 for Data Science</h3>
+
+            <a href="https://courses.cognitiveclass.ai/certificates/5144429495e941178298a9c07b52dede" target="_blank">
+                Verify Certificate
+            </a>
+
+            <h3>AI Literacy
+            IBM SkillsBuild</h3>
+
+            <a href="https://www.credly.com/go/mT6QDRE7" target="_blank">
+                Verify Certificate
+            </a>
+
+            <h3>EF SET English Certificate</h3>
+
+            <a href="https://cert.efset.org/EFd1F4" target="_blank">
+                Verify Certificate
+            </a>
+
+            <h3>English for Tourism Professionals MOOC</h3>
+
+            <a href="https://api.badgr.io/public/assertions/77FKJYp4S5-u3fvvFQazyQ"
+               target="_blank" rel="noopener noreferrer">
+               Verify Certificate
+            </a>
 
             <p>
                 Introduction to Computer Science.
@@ -673,189 +531,6 @@ footer {
             explore Artificial Intelligence and build innovative
             digital solutions that positively impact my community.
         </p>
-
-    </div>
-
-</div>
-</section>
-
-<!-- FOOTBALL SECTION -->
-
-<section id="football" class="football-section">
-
-<div class="container">
-
-    <div class="football-heading">
-
-        <h2>Football Legends</h2>
-
-        <p>
-            A small tribute to some of football's
-            most famous names and teams.
-        </p>
-
-    </div>
-
-    <div class="football-grid">
-
-        <!-- MESSI -->
-
-        <article class="football-card">
-
-            <h3>Lionel Messi</h3>
-
-            <p>
-                Lionel Messi is an Argentine football player
-                born in 1987. He is famous for his incredible
-                dribbling, creativity and achievements with
-                FC Barcelona.
-            </p>
-
-            <span class="football-label">
-                Argentine Football Legend
-            </span>
-
-        </article>
-
-        <!-- RONALDO -->
-
-        <article class="football-card">
-
-            <h3>Cristiano Ronaldo</h3>
-
-            <p>
-                Cristiano Ronaldo is a Portuguese football
-                player born in 1985. He is known for his
-                goal-scoring ability, athleticism and
-                remarkable career with several major clubs.
-            </p>
-
-            <span class="football-label">
-                Portuguese Football Legend
-            </span>
-
-        </article>
-
-        <!-- BARCELONA -->
-
-        <article class="football-card">
-
-            <h3>FC Barcelona</h3>
-
-            <p>
-                FC Barcelona is a famous Spanish football
-                club founded in 1899. The club is known
-                for its history, attacking style and
-                youth academy, La Masia.
-            </p>
-
-            <span class="football-label">
-                Founded in 1899
-            </span>
-
-        </article>
-
-    </div>
-
-    <!-- FOOTBALL STATS -->
-
-    <div class="football-stats">
-
-        <div class="stat-box">
-            <strong>1987</strong>
-            <span>Messi's Birth Year</span>
-        </div>
-
-        <div class="stat-box">
-            <strong>1985</strong>
-            <span>Ronaldo's Birth Year</span>
-        </div>
-
-        <div class="stat-box">
-            <strong>1899</strong>
-            <span>Barcelona Founded</span>
-        </div>
-
-        <div class="stat-box">
-            <strong>10</strong>
-            <span>Messi's Barcelona Shirt</span>
-        </div>
-
-    </div>
-
-    <!-- ACHIEVEMENTS TABLE -->
-
-    <div class="history-box">
-
-        <h3>Football Information</h3>
-
-        <p>
-            A quick comparison of football legends
-            and their backgrounds.
-        </p>
-
-        <table class="football-table">
-
-            <thead>
-                <tr>
-                    <th>Name</th>
-                    <th>Country</th>
-                    <th>Known For</th>
-                </tr>
-            </thead>
-
-            <tbody>
-
-                <tr>
-                    <td>Lionel Messi</td>
-                    <td>Argentina</td>
-                    <td>Dribbling and Creativity</td>
-                </tr>
-
-                <tr>
-                    <td>Cristiano Ronaldo</td>
-                    <td>Portugal</td>
-                    <td>Goals and Athleticism</td>
-                </tr>
-
-                <tr>
-                    <td>FC Barcelona</td>
-                    <td>Spain</td>
-                    <td>Football History</td>
-                </tr>
-
-            </tbody>
-
-        </table>
-
-    </div>
-
-    <!-- OFFICIAL LINKS -->
-
-    <div class="history-box">
-
-        <h3>Official Football Websites</h3>
-
-        <p>
-            Visit official websites to discover more
-            about football players and clubs.
-        </p>
-
-        <a class="football-link"
-           href="https://www.fcbarcelona.com/"
-           target="_blank"
-           rel="noopener noreferrer">
-            FC Barcelona Official Website →
-        </a>
-
-        <br>
-
-        <a class="football-link"
-           href="https://www.fifa.com/"
-           target="_blank"
-           rel="noopener noreferrer">
-            FIFA Official Website →
-        </a>
 
     </div>
 
